@@ -5,7 +5,8 @@
 - constructor
   $target, props, 초기화 
 
-- setup - state 초기화, 데이터 흐름에 포함되지 않는 개별 필드 추가 등. init이 더 어울릴지도 
+- setup  
+  state 초기화, 데이터 흐름에 포함되지 않는 개별 필드 추가 등. init이 더 어울릴지도 
 
 - render - getTemplate에서 반환받은 컴포넌트의 template를 innerHTML에 추가, mounted 호출 
 
@@ -17,7 +18,7 @@
 
 - addEvent - **컴포넌트 $target**에 대상, 콜백 함수를 받아 이벤트 위임 등록
 
-setState - 컴포넌트의 상태를 변경하고 render 호출 
+- setState - 컴포넌트의 상태를 변경하고 render 호출 
 
 ### 문제점
 
