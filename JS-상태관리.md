@@ -34,6 +34,8 @@ render가 완료된 컴포넌트에 이벤트 등록 (addEvent 호출)
 
 3. 변경된 상태를 기반으로 작성된 새로운 템플릿 리터럴(새로운 DOM객체)을 innerHTML에 할당하게 되어 **애니메이션이 적용되지 않는다**
 ($target은 적용 됨.)
+https://codepen.io/dmgpgdmgpg/pen/eYBeeVg
+애니메이션 관련 테스트 코드. 
 
 ### 개선 방향 
 
