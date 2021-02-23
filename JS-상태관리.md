@@ -6,7 +6,7 @@
   $target, props, 초기화 
 
 - **setup**  
-  state 초기화, 데이터 흐름에 포함되지 않는 개별 필드 추가 등. init이 더 어울릴지도 
+  state 초기화, 데이터 흐름에 포함되지 않는 개별 필드 추가 등. init, mount가 더 어울리는듯
 
 - **render**  
 getTemplate에서 반환받은 컴포넌트의 template를 innerHTML에 추가, mounted 호출 
