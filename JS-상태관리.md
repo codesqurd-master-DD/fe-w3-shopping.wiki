@@ -2,7 +2,7 @@
 
 ![Component_flow](https://user-images.githubusercontent.com/41738385/108870238-47855300-763b-11eb-987d-573f5d73a8ee.png)
 
-- **constructor**
+- **constructor**  
   $target, props, 초기화 
 
 - **setup**  
